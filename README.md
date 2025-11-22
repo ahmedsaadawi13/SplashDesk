@@ -120,7 +120,7 @@ SplashDesk/
 ### Step 1: Clone or Download
 
 ```bash
-git clone https://github.com/yourusername/splashdesk.git
+git clone https://github.com/ahmedsaadawi13/splashdesk.git
 cd splashdesk
 ```
 
